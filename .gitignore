@@ -1,0 +1,55 @@
+# --- Python & Environment ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+
+# --- Jupyter & Google Colab ---
+.ipynb_checkpoints
+.virtual_documents/
+# Colab specific hidden files
+.config/
+sample_data/
+
+# --- Machine Learning (Models & Weights) ---
+# Better to host these on S3/GCS/HuggingFace than git
+*.pt
+*.pth
+*.pwf
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+# Exclude entire models folder if you have one
+models/
+outputs/
+
+# --- Data & Logs ---
+# Never commit raw datasets
+data/
+datasets/
+*.csv
+*.jsonl
+*.parquet
+*.sql
+*.sqlite
+
+# Experiment tracking (Tensorboard/Weights & Biases)
+runs/
+wandb/
+lightning_logs/
+
+# --- Streamlit ---
+.streamlit/config.toml
+# If you use streamlit's secrets locally
+.streamlit/secrets.toml
+
+# --- OS & IDE ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
